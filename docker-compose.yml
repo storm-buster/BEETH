@@ -1,0 +1,17 @@
+# 'version' attribute is removed
+services:
+  # The Fusion API Service
+  fusion-api:
+    build: ./prototype_3_api
+    container_name: fusion-api-container
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./prototype_3_api/models:/app/models
+
+  # The IDS Agent Service
+  ids-agent:
+    build: ./ids_agent_1
+    container_name: ids-agent-container
+    depends_on:
+      - fusion-api
