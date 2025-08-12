@@ -1,7 +1,9 @@
+# Ignore Python virtual environment
 venv/
+
+# Ignore Python cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-.DS_Store
+*.py[cod]
+
+# Ignore environment files
+.env
